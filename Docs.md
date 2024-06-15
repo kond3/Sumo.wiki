@@ -36,32 +36,33 @@ This is done with 50 iterations of the `shred` command, making them unrecoverabl
 #### First step is to create all needed id-key pairs through the Sumologic web interface
 This is done going to `Administration` -> `Security` -> `Access Key`
 
-![Step 01](https://github.com/kond3/Sumo/blob/main/images/Step_01.png)
+![Step 01](https://github.com/kond3/Images/blob/main/Sumo/Step_01.png)
 
-![Step 02](https://github.com/kond3/Sumo/blob/main/images/Step_03.png)
+![Step 02](https://github.com/kond3/Images/blob/main/Sumo/Step_03.png)
 
 #### The actual execution can now start
-![Step 03](https://github.com/kond3/Sumo/blob/main/images/Step_05.png)
-![Step 04](https://github.com/kond3/Sumo/blob/main/images/Step_06.png)
-![Step 05](https://github.com/kond3/Sumo/blob/main/images/Step_07.png)
-![Step 06](https://github.com/kond3/Sumo/blob/main/images/Step_08.png)
-![Step 07](https://github.com/kond3/Sumo/blob/main/images/Step_09.png)
-![Step 08](https://github.com/kond3/Sumo/blob/main/images/Step_10.png)
-![Step 09](https://github.com/kond3/Sumo/blob/main/images/Step_11.png)
-![Step 10](https://github.com/kond3/Sumo/blob/main/images/Step_12.png)
-![Step 11](https://github.com/kond3/Sumo/blob/main/images/Step_13.png)
+![Step 03](https://github.com/kond3/Images/blob/main/Sumo/Step_05.png)
+![Step 04](https://github.com/kond3/Images/blob/main/Sumo/Step_06.png)
+![Step 05](https://github.com/kond3/Images/blob/main/Sumo/Step_07.png)
+![Step 06](https://github.com/kond3/Images/blob/main/Sumo/Step_08.png)
+![Step 07](https://github.com/kond3/Images/blob/main/Sumo/Step_09.png)
+![Step 08](https://github.com/kond3/Images/blob/main/Sumo/Step_10.png)
+![Step 09](https://github.com/kond3/Images/blob/main/Sumo/Step_11.png)
+![Step 10](https://github.com/kond3/Images/blob/main/Sumo/Step_12.png)
+![Step 11](https://github.com/kond3/Images/blob/main/Sumo/Step_13.png)
 
-![Step 12](https://github.com/kond3/Sumo/blob/main/images/Step_14.png)
-![Step 13](https://github.com/kond3/Sumo/blob/main/images/Step_15.png)
-![Step 14](https://github.com/kond3/Sumo/blob/main/images/Step_16-fotor.png)
-![Step 15](https://github.com/kond3/Sumo/blob/main/images/Step_17-fotor.png)
-![Step 16](https://github.com/kond3/Sumo/blob/main/images/Step_18.png)
+![Step 12](https://github.com/kond3/Images/blob/main/Sumo/Step_14.png)
+![Step 13](https://github.com/kond3/Images/blob/main/Sumo/Step_15.png)
+![Step 14](https://github.com/kond3/Images/blob/main/Sumo/Step_16-fotor.png)
+![Step 15](https://github.com/kond3/Images/blob/main/Sumo/Step_17-fotor.png)
+![Step 16](https://github.com/kond3/Images/blob/main/Sumo/Step_18.png)
 
-![Step 17](https://github.com/kond3/Sumo/blob/main/images/Step_19-fotor.png)
+![Step 17](https://github.com/kond3/Images/blob/main/Sumo/Step_19-fotor.png)
 
-![Step 18](https://github.com/kond3/Sumo/blob/main/images/Step_20-fotor.png)
-![Step 19](https://github.com/kond3/Sumo/blob/main/images/Step_21-fotor.png)
-![Step 21](https://github.com/kond3/Sumo/blob/main/images/Step_23.png)
+![Step 18](https://github.com/kond3/Images/blob/main/Sumo/Step_20-fotor.png)
+![Step 19](https://github.com/kond3/Images/blob/main/Sumo/Step_21-fotor.png)
+![Step 20](https://github.com/kond3/Images/blob/main/Sumo/Step_22.png)
+![Step 21](https://github.com/kond3/Images/blob/main/Sumo/Step_23.png)
 
 ***
 ## Notes
