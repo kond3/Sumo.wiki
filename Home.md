@@ -26,7 +26,7 @@ There are three options:
 * Medium:    For each resource the json file is shown, the user can confirm or cancel the uplaod
 * Advanced:  For each resource the json file is shown, the user can confirm, cancel the uplaod or change the resource (throug the `nano` editor) and then perform the upload
 ### Final steps
-#### 9. If errors where encountered, they are listed with the relative resosurce
+#### 9. If errors where encountered, they are listed with the relative resosurces
 #### 10. All credential are deleted
 This is done with 50 iterations of the `shred` command, making them unrecoverable (military standard is 25).
 
