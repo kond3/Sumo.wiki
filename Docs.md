@@ -1,6 +1,6 @@
 # Welcome to the Sumo wiki!
 ## Program flow schema
-![Program schema](https://github.com/kond3/Sumo/blob/main/images/schema.png)
+![Program schema](https://github.com/kond3/Images/blob/main/Sumo/schema.png)
 ***
 ### The program execution follows this steps:
 ### Initial configuration
