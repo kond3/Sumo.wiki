@@ -16,9 +16,9 @@ Eventually, the archive is saved under `./backups/log_date.tar`. This step is pe
 <br>
 Credentials are saved under `./creds/old_n.txt`.
 
-**4. For each previous tenant inserted, asks what resources he wants to replicate, along with their API url and parameters**
+**4. For each previous tenant inserted, asks what resources he wants to replicate**
 <br>
-API url and parameter are taken from `./api/import.txt` and saved under `./import/old_n/resources.txt`.
+API url and parameter are taken from `./api/import.txt` and selected resources names saved under `./import/old_n/resources.txt`.
 ### Import section
 **5. Performs the actual import using the "Get list of all resource" API call for each selected resource**
 <br>
